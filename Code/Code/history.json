@@ -1,0 +1,488 @@
+[
+  {
+    "message": "Phát hiện lửa",
+    "time": "01:37:37 1/8/2025",
+    "data": {
+      "temp": 32,
+      "hum": 80,
+      "gas": 105,
+      "flame": "Phát hiện",
+      "rain": "Không",
+      "door": "Đang đóng",
+      "canopy": "Đang đóng",
+      "time": "01:30:45 01/08/2025"
+    }
+  },
+  {
+    "message": "Trạng thái mái che: Đang mở",
+    "time": "01:38:00 1/8/2025",
+    "data": {
+      "temp": 32,
+      "hum": 80,
+      "gas": 104,
+      "flame": "Không",
+      "rain": "Không",
+      "door": "Đang đóng",
+      "canopy": "Đang mở",
+      "time": "01:31:08 01/08/2025"
+    }
+  },
+  {
+    "message": "Trạng thái mái che: Đang đóng",
+    "time": "01:38:13 1/8/2025",
+    "data": {
+      "temp": 32,
+      "hum": 80,
+      "gas": 104,
+      "flame": "Không",
+      "rain": "Không",
+      "door": "Đang đóng",
+      "canopy": "Đang đóng",
+      "time": "01:31:21 01/08/2025"
+    }
+  },
+  {
+    "message": "Phát hiện rò rỉ gas",
+    "time": "01:38:23 1/8/2025",
+    "data": {
+      "temp": 32,
+      "hum": 80,
+      "gas": 493,
+      "flame": "Không",
+      "rain": "Không",
+      "door": "Đang đóng",
+      "canopy": "Đang đóng",
+      "time": "01:31:31 01/08/2025"
+    }
+  },
+  {
+    "message": "Trạng thái mái che: Đang mở",
+    "time": "01:51:29 1/8/2025",
+    "data": {
+      "temp": 32,
+      "hum": 80,
+      "gas": 100,
+      "flame": "Không",
+      "rain": "Không",
+      "door": "Đang đóng",
+      "canopy": "Đang mở",
+      "time": "01:44:37 01/08/2025"
+    }
+  },
+  {
+    "message": "Trạng thái mái che: Đang đóng",
+    "time": "01:51:39 1/8/2025",
+    "data": {
+      "temp": 32,
+      "hum": 79,
+      "gas": 100,
+      "flame": "Không",
+      "rain": "Không",
+      "door": "Đang đóng",
+      "canopy": "Đang đóng",
+      "time": "01:44:48 01/08/2025"
+    }
+  },
+  {
+    "message": "Thực hiện: Mở cửa",
+    "time": "01:51:47 1/8/2025",
+    "data": {
+      "raw": "Chưa có dữ liệu",
+      "door": "Đang mở",
+      "canopy": "Đang đóng",
+      "temp": 32,
+      "hum": 80,
+      "gas": 102,
+      "flame": "Không",
+      "rain": "Không",
+      "time": "01:44:55 01/08/2025"
+    }
+  },
+  {
+    "message": "Thực hiện: Đóng cửa",
+    "time": "01:51:49 1/8/2025",
+    "data": {
+      "raw": "Chưa có dữ liệu",
+      "door": "Đang đóng",
+      "canopy": "Đang đóng",
+      "temp": 32,
+      "hum": 80,
+      "gas": 97,
+      "flame": "Không",
+      "rain": "Không",
+      "time": "01:44:57 01/08/2025"
+    }
+  },
+  {
+    "message": "Phát hiện mưa",
+    "time": "01:51:58 1/8/2025",
+    "data": {
+      "temp": 32,
+      "hum": 79,
+      "gas": 95,
+      "flame": "Không",
+      "rain": "Có",
+      "door": "Đang đóng",
+      "canopy": "Đang đóng",
+      "time": "01:45:07 01/08/2025"
+    }
+  },
+  {
+    "message": "Phát hiện rò rỉ gas",
+    "time": "01:56:41 1/8/2025",
+    "data": {
+      "temp": 32,
+      "hum": 80,
+      "gas": 425,
+      "flame": "Không",
+      "rain": "Không",
+      "door": "Đang đóng",
+      "canopy": "Đang đóng",
+      "time": "01:49:49 01/08/2025"
+    }
+  },
+  {
+    "message": "Phát hiện lửa",
+    "time": "01:57:02 1/8/2025",
+    "data": {
+      "temp": 32,
+      "hum": 80,
+      "gas": 93,
+      "flame": "Phát hiện",
+      "rain": "Không",
+      "door": "Đang đóng",
+      "canopy": "Đang đóng",
+      "time": "01:50:11 01/08/2025"
+    }
+  },
+  {
+    "message": "Thực hiện: Mở cửa",
+    "time": "07:32:48 1/8/2025",
+    "data": {
+      "raw": "Chưa có dữ liệu",
+      "door": "Đang mở",
+      "canopy": "Đang đóng",
+      "temp": 27,
+      "hum": 79,
+      "gas": 90,
+      "flame": "Không",
+      "rain": "Không",
+      "time": "07:32:43 01/08/2025"
+    }
+  },
+  {
+    "message": "Thực hiện: Đóng cửa",
+    "time": "07:32:50 1/8/2025",
+    "data": {
+      "raw": "Chưa có dữ liệu",
+      "door": "Đang đóng",
+      "canopy": "Đang đóng",
+      "temp": 26,
+      "hum": 78,
+      "gas": 90,
+      "flame": "Không",
+      "rain": "Không",
+      "time": "07:32:44 01/08/2025"
+    }
+  },
+  {
+    "message": "Phát hiện lửa",
+    "time": "07:32:51 1/8/2025",
+    "data": {
+      "temp": 27,
+      "hum": 78,
+      "gas": 94,
+      "flame": "Phát hiện",
+      "rain": "Không",
+      "door": "Đang đóng",
+      "canopy": "Đang đóng",
+      "time": "07:32:46 01/08/2025"
+    }
+  },
+  {
+    "message": "Thực hiện: Mở cửa",
+    "time": "07:33:20 1/8/2025",
+    "data": {
+      "raw": "Chưa có dữ liệu",
+      "door": "Đang mở",
+      "canopy": "Đang đóng",
+      "temp": 27,
+      "hum": 79,
+      "gas": 90,
+      "flame": "Không",
+      "rain": "Không",
+      "time": "07:33:14 01/08/2025"
+    }
+  },
+  {
+    "message": "Thực hiện: Đóng cửa",
+    "time": "07:33:21 1/8/2025",
+    "data": {
+      "raw": "Chưa có dữ liệu",
+      "door": "Đang đóng",
+      "canopy": "Đang đóng",
+      "temp": 27,
+      "hum": 79,
+      "gas": 90,
+      "flame": "Không",
+      "rain": "Không",
+      "time": "07:33:16 01/08/2025"
+    }
+  },
+  {
+    "message": "Phát hiện lửa",
+    "time": "07:33:37 1/8/2025",
+    "data": {
+      "temp": 27,
+      "hum": 78,
+      "gas": 94,
+      "flame": "Phát hiện",
+      "rain": "Không",
+      "door": "Đang đóng",
+      "canopy": "Đang đóng",
+      "time": "07:33:32 01/08/2025"
+    }
+  },
+  {
+    "message": "Phát hiện mưa",
+    "time": "07:34:07 1/8/2025",
+    "data": {
+      "temp": 27,
+      "hum": 78,
+      "gas": 89,
+      "flame": "Không",
+      "rain": "Có",
+      "door": "Đang đóng",
+      "canopy": "Đang đóng",
+      "time": "07:34:02 01/08/2025"
+    }
+  },
+  {
+    "message": "Phát hiện lửa",
+    "time": "07:34:32 1/8/2025",
+    "data": {
+      "temp": 27,
+      "hum": 77,
+      "gas": 89,
+      "flame": "Phát hiện",
+      "rain": "Không",
+      "door": "Đang đóng",
+      "canopy": "Đang đóng",
+      "time": "07:34:27 01/08/2025"
+    }
+  },
+  {
+    "message": "Phát hiện rò rỉ gas",
+    "time": "08:06:46 1/8/2025",
+    "data": {
+      "temp": 27,
+      "hum": 63,
+      "gas": 418,
+      "flame": "Không",
+      "rain": "Không",
+      "door": "Đang đóng",
+      "canopy": "Đang đóng",
+      "time": "08:06:40 01/08/2025"
+    }
+  },
+  {
+    "message": "Thực hiện: Mở mái che",
+    "time": "08:26:32 1/8/2025",
+    "data": {
+      "raw": "Chưa có dữ liệu",
+      "door": "Đang đóng",
+      "canopy": "Đang mở",
+      "temp": 27,
+      "hum": 59,
+      "gas": 120,
+      "flame": "Không",
+      "rain": "Không",
+      "time": "08:26:26 01/08/2025"
+    }
+  },
+  {
+    "message": "Trạng thái mái che: Đang mở",
+    "time": "08:26:41 1/8/2025",
+    "data": {
+      "temp": 27,
+      "hum": 59,
+      "gas": 120,
+      "flame": "Không",
+      "rain": "Không",
+      "door": "Đang đóng",
+      "canopy": "Đang mở",
+      "time": "08:26:36 01/08/2025"
+    }
+  },
+  {
+    "message": "Thực hiện: Đóng mái che",
+    "time": "08:26:45 1/8/2025",
+    "data": {
+      "raw": "Chưa có dữ liệu",
+      "door": "Đang đóng",
+      "canopy": "Đang đóng",
+      "temp": 26,
+      "hum": 59,
+      "gas": 119,
+      "flame": "Không",
+      "rain": "Không",
+      "time": "08:26:40 01/08/2025"
+    }
+  },
+  {
+    "message": "Trạng thái mái che: Đang đóng",
+    "time": "08:26:55 1/8/2025",
+    "data": {
+      "temp": 27,
+      "hum": 59,
+      "gas": 123,
+      "flame": "Không",
+      "rain": "Không",
+      "door": "Đang đóng",
+      "canopy": "Đang đóng",
+      "time": "08:26:49 01/08/2025"
+    }
+  },
+  {
+    "message": "Phát hiện lửa",
+    "time": "09:11:47 1/8/2025",
+    "data": {
+      "temp": 28,
+      "hum": 69,
+      "gas": 112,
+      "flame": "Phát hiện",
+      "rain": "Không",
+      "door": "Đang đóng",
+      "canopy": "Đang đóng",
+      "time": "09:11:42 01/08/2025"
+    }
+  },
+  {
+    "message": "Trạng thái cửa: Đang mở",
+    "time": "09:13:46 1/8/2025",
+    "data": {
+      "temp": 28,
+      "hum": 71,
+      "gas": 131,
+      "flame": "Không",
+      "rain": "Không",
+      "door": "Đang mở",
+      "canopy": "Đang đóng",
+      "time": "09:13:41 01/08/2025"
+    }
+  },
+  {
+    "message": "Trạng thái cửa: Đang đóng",
+    "time": "09:13:51 1/8/2025",
+    "data": {
+      "temp": 28,
+      "hum": 71,
+      "gas": 106,
+      "flame": "Không",
+      "rain": "Không",
+      "door": "Đang đóng",
+      "canopy": "Đang đóng",
+      "time": "09:13:45 01/08/2025"
+    }
+  },
+  {
+    "message": "Trạng thái mái che: Đang mở",
+    "time": "09:14:27 1/8/2025",
+    "data": {
+      "temp": 28,
+      "hum": 72,
+      "gas": 107,
+      "flame": "Không",
+      "rain": "Không",
+      "door": "Đang đóng",
+      "canopy": "Đang mở",
+      "time": "09:14:21 01/08/2025"
+    }
+  },
+  {
+    "message": "Trạng thái mái che: Đang đóng",
+    "time": "09:14:42 1/8/2025",
+    "data": {
+      "temp": 28,
+      "hum": 71,
+      "gas": 109,
+      "flame": "Không",
+      "rain": "Không",
+      "door": "Đang đóng",
+      "canopy": "Đang đóng",
+      "time": "09:14:36 01/08/2025"
+    }
+  },
+  {
+    "message": "Phát hiện rò rỉ gas",
+    "time": "09:14:52 1/8/2025",
+    "data": {
+      "temp": 28,
+      "hum": 72,
+      "gas": 470,
+      "flame": "Không",
+      "rain": "Không",
+      "door": "Đang đóng",
+      "canopy": "Đang đóng",
+      "time": "09:14:46 01/08/2025"
+    }
+  },
+  {
+    "message": "Phát hiện lửa",
+    "time": "09:15:19 1/8/2025",
+    "data": {
+      "temp": 28,
+      "hum": 72,
+      "gas": 119,
+      "flame": "Phát hiện",
+      "rain": "Không",
+      "door": "Đang đóng",
+      "canopy": "Đang đóng",
+      "time": "09:15:14 01/08/2025"
+    }
+  },
+  {
+    "message": "Phát hiện rò rỉ gas",
+    "time": "09:16:00 1/8/2025",
+    "data": {
+      "temp": 28,
+      "hum": 72,
+      "gas": 481,
+      "flame": "Không",
+      "rain": "Không",
+      "door": "Đang đóng",
+      "canopy": "Đang đóng",
+      "time": "09:15:55 01/08/2025"
+    }
+  },
+  {
+    "message": "Thực hiện: Mở cửa",
+    "time": "22:14:16 25/8/2025",
+    "data": {
+      "raw": "Chưa có dữ liệu",
+      "door": "Đang mở",
+      "canopy": "Đang đóng",
+      "temp": 28,
+      "hum": 95,
+      "gas": 136,
+      "flame": "Không",
+      "rain": "Không",
+      "time": "07:33:44 01/08/2025"
+    }
+  },
+  {
+    "message": "Thực hiện: Đóng cửa",
+    "time": "22:14:20 25/8/2025",
+    "data": {
+      "raw": "Chưa có dữ liệu",
+      "door": "Đang đóng",
+      "canopy": "Đang đóng",
+      "temp": 28,
+      "hum": 95,
+      "gas": 132,
+      "flame": "Không",
+      "rain": "Không",
+      "time": "07:33:48 01/08/2025"
+    }
+  }
+]
